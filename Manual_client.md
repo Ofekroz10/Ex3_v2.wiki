@@ -2,10 +2,10 @@
 This class represents a client.
 
 <h3>About the automatic algorithm</h3>
-The algorithm iterate all over the robots. For each robot, it calculates the "time" that the robot have to spend to get this fruit, by this formula: DISTANCE = TIME * SPEED. After this, the "special" value for each fruit calculates by this way:   
- ```java
-(CONSTANT /time) *(time_percent) + (score_percent * fruit.value)
-```  
+The algorithm iterate all over the robots. For each robot, it calculates the "time" that the robot have to spend to get this fruit, by this formula: DISTANCE = TIME * SPEED. After this, the "special" value for each fruit calculates by this way: <br>   
+
+****(CONSTANT /time) *(time_percent) + (score_percent * fruit.value)****
+<br>  <br>
  Usually, the time_percent = 0.8, and score_percent =0.2, the reason is to increase the speed of the robot. 
 <br><br>
 
